@@ -5,7 +5,7 @@ nextflow path/to/m6APipe/main.nf --readPaths path/to/datapath --designfile path/
 ```
 As you can see, you can use the parameter like the above command "--fasta path/to/fasta_file" 
 
-| Mandatory arguments  |
+| Mandatory arguments|  |
 | --- | --- |
 | readPaths | Path to input data (must be surrounded with quotes) |
 | genome  | Name of iGenomes reference |
@@ -21,7 +21,7 @@ As you can see, you can use the parameter like the above command "--fasta path/t
 
 
 
-| Options  |
+| Options|  |
 | --- | --- |
 | tophat2_index | Path to tophat2 index, eg. "path/to/Tophat2Index/\*" |
 | hisat2_index  | Path to hisat2 index, eg. "path/to/Hisat2Index/\*" |
@@ -32,7 +32,7 @@ As you can see, you can use the parameter like the above command "--fasta path/t
 | skip_peakCalling  | Skip all Peak Calling steps |
 | skip_diffpeakCalling | Skip all Differential methylation analysis |
 
-| Other options  |
+| Other options|  |
 | --- | --- |
 | outdir | The output directory where the results will be saved, defalut = $baseDir/results |
 | email  | Set this parameter to your e-mail address to get a summary e-mail with details of the run sent to you when the workflow exits |
