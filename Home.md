@@ -39,13 +39,13 @@ git clone https://github.com/compgenomics/MeTPeak.git && \
 docker pull ninomoriaty/m6apipe
 ```
 # Usage
-## Run docker
-```
-nextflow -c nextflow.config main.nf -profile docker
-```
 ## Prebuilded conda environment
 ```
 nextflow -c nextflow.config main.nf
+```
+## Run docker
+```
+nextflow -c nextflow.config main.nf -profile docker
 ```
 # m6APipe Workflow
 ## Pipeline Steps
