@@ -39,11 +39,47 @@ git clone https://github.com/compgenomics/MeTPeak.git && \
 docker pull ninomoriaty/m6apipe
 ```
 # Usage
-## Prebuilded conda environment
+## Setting your own config
+Edit the nextflow.config and define "readPaths", "aligners", "designfile", "comparefile" and correspondiente alignment index for recommend.
+Designfile is just like the following table with a comma separated. 
+
+| Sample_ID | input_FileName | ip_FileName | Group |
+| --- | --- | --- | --- |
+| H1A_Endo | A | B | group_Endo |
+| H1A_ES | C | D | group_ES |
+| H1B_Endo | E | F | group_Endo |
+| H1B_ES | G | H | group_ES |
+
+Comparefile is just like the following text which is a "\_vs\_" between two groups. 
+>group_Endo_vs_group_ES
+
+While your data is paired-end, you need to make the file name format, just like "A_R1.fastq[.gz]" or  "A_1.fastq[.gz]".( A is the file name, like the above table's input_FileName ) 
+For example, your paired-end data file name is the following text if your designfile is the above table.
+```
+# paired-end data file names
+A_R1.fastq 
+A_R2.fastq 
+B_R1.fastq
+B_R2.fastq
+------  OR  -------
+A_1.fastq 
+A_2.fastq 
+B_1.fastq
+B_2.fastq
+```
+
+And then the single-end data file name is just like the following text.
+```
+# single-end data file names
+A.fastq 
+B.fastq
+```
+## Running
+### Prebuilded conda environment
 ```
 nextflow -c nextflow.config main.nf
 ```
-## Run docker
+### Run docker
 ```
 nextflow -c nextflow.config main.nf -profile docker
 ```
