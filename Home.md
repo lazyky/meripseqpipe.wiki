@@ -39,8 +39,13 @@ git clone https://github.com/compgenomics/MeTPeak.git && \
 docker pull ninomoriaty/m6apipe
 ```
 # Usage
+## Run docker
 ```
-
+nextflow -c nextflow.config main.nf -profile docker
+```
+## Prebuilded conda environment
+```
+nextflow -c nextflow.config main.nf
 ```
 # m6APipe Workflow
 ## Pipeline Steps
@@ -56,4 +61,3 @@ You can skip the tools by using `--skip_ToolsName` or not(default).
 | Combines Peaks information              | RobustRankAggreg, BEDtools      |---------------------------------|
 | Methylation analysis                    | MeTDiff, QNB, MATK, Wilcox-test |-  --skip_diffpeakCalling true  -|
 | Expression analysis                     | htseq, deseq2, edgeR, cufflinks |---  --skip_expressiion true  ---|
-
