@@ -1,7 +1,7 @@
 # Parameters of Config File
 The typical command for running the pipeline is as follows:
 ```
-nextflow path/to/m6APipe/main.nf --readPaths path/to/datapath --designfile path/to/designfile --comparefile path/to/comparefile -profile standard,docker 
+nextflow path/to/m6APipe/main.nf -c nextflow.config --readPaths path/to/datapath --designfile path/to/designfile --comparefile path/to/comparefile -profile standard[,docker] -resume
 ```
 As you can see, you can use the parameter like the above command "--fasta path/to/fasta_file" 
 ## Detail of parameters
