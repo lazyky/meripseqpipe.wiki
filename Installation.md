@@ -3,7 +3,8 @@
 ```
 git clone https://github.com/kingzhuky/m6APipe.git && \
 cd m6APipe && \
-conda env create -f environment.yml
+conda env create -f environment.yml && \
+conda activate nf-core-m6APipe-1.0dev
 ```
 Waiting for the conda environment of m6APipe to be built.
 ### Install MATK
