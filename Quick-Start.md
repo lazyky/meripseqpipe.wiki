@@ -1,7 +1,7 @@
 # Setting your own config
 ## Designfile
 Edit the nextflow.config and define "readPaths", "aligners", "designfile", "comparefile" and correspondiente alignment index for recommend.
-Designfile is just like the following table with a comma(,) separated, which is .csv suffix file.
+Designfile is just like the following table with a comma (,) separated, which is .csv suffix file.
 
 | Sample_ID | input_FileName | ip_FileName | Group |
 | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Designfile is just like the following table with a comma(,) separated, which is 
 | H1B_Endo | E | F | group_Endo |
 | H1B_ES | G | H | group_ES |
 
-Tips
+>Tips
 >1. If your data is .fastq.gz suffix file, please add the parameter of gzip, just like "--gzip true".
 >2. If your filename of data is "Hela_cell_input.fastq.gz", please write its filename as "Hela_cell_input".
 
