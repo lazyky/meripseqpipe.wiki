@@ -9,17 +9,17 @@ As you can see, you can use the parameter like the above command "--fasta path/t
 | Mandatory arguments|  |
 | --- | --- |
 | readPaths | Path to input data (must be surrounded with quotes) |
-| designfile  | Path to file of designfile ( format: Sample_ID,input_FileName,ip_FileName,Group ) |
-| comparefile  | Path to file of comparefile ( format: A_vs_B ) |
 | fasta  | Path to genome sequence file ( .fa ) |
 | gtf | Path to genome annotation file ( .gtf ) |
-| gzip | Boolean value ( true/false ) : True means your data is gzip compressed ( .gz ) while false is not |
-| singleEnd  | Specifies that the input is single end reads |
-| stranded | Specifies that the input is strand specific ( yes/no/reverse ), defalut is 'no' |
 | aligners | star/bwa/tophat2/hisat2/none (must be surrounded with quotes) 'none' means input file is BAM file and skip alignment |
 | peakCalling_mode  | "group" OR "independence" ( Group means that there are biological replicates in function of PeakCalling, while independence means no biological replicate) |
 | methylation_analysis_mode | "MATK" OR "QNB" OR "Wilcox-test" OR "MeTDiff" |
-
+| expression_analysis_mode | "DESeq2" OR "EdgeR" OR "none" |
+| designfile  | Path to file of designfile ( format: Sample_ID,input_FileName,ip_FileName,Group ) |
+| comparefile  | Path to file of comparefile ( format: A_vs_B ) |
+| gzip | Boolean value ( true/false ) : True means your data is gzip compressed ( .gz ) while false is not |
+| singleEnd  | Specifies that the input is single end reads |
+| stranded | Specifies that the input is strand specific ( yes/no/reverse ), defalut is 'no' |
 
 
 | Options|  |
