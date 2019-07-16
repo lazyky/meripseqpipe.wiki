@@ -9,6 +9,7 @@ Designfile is just like the following table with a comma(,) separated, which is 
 | H1A_ES | C | D | group_ES |
 | H1B_Endo | E | F | group_Endo |
 | H1B_ES | G | H | group_ES |
+
 Tips
 >1. If your data is .fastq.gz suffix file, please add the parameter of gzip, just like "--gzip true".
 >2. If your filename of data is "Hela_cell_input.fastq.gz", please write its filename as "Hela_cell_input".
