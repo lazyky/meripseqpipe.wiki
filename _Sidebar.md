@@ -3,7 +3,7 @@
     + [Installation](https://github.com/kingzhuky/m6APipe/wiki/Installation)
     + [Quick Start](https://github.com/kingzhuky/m6APipe/wiki/Quick-Start)
     + [Parameters](https://github.com/kingzhuky/m6APipe/wiki/Parameters-of-Config-File)
-    + [Output Interpretations]()
+    + [Output Interpretations](https://github.com/kingzhuky/m6APipe/wiki/Output Interpretations)
     + [FAQ]()
 - [Contributions]()
 - [Dependencies](https://github.com/kingzhuky/m6APipe/wiki/Dependencies)
