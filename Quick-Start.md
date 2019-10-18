@@ -1,4 +1,6 @@
 # Setting your own config
+## Modify nextflow.config
+Edit the nextflow.config, modify the aligners' index, genome file and analysis mode.
 ## Designfile
 Edit the nextflow.config and define "readPaths", "aligners", "designfile", "comparefile" and correspondiente alignment index for recommend.
 Designfile is just like the following table with a comma (,) separated, which is .csv suffix file.
