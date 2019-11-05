@@ -31,6 +31,12 @@ git clone https://github.com/compgenomics/MeTPeak.git && \
     R CMD INSTALL MeTPeak_1.0.0.tar.gz && \
     rm -rf MeTPeak*
 ```
+### install MSPC
+Download [MSPC](https://github.com/Genometric/MSPC) and [.NET Core Runtime](https://dotnet.microsoft.com/download/dotnet-core/2.1)
+```
+wget https://github.com/Genometric/MSPC/releases/download/v3.3.1/mspc_v3.3.1.zip && \
+    unzip mspc_v3.3.1.zip
+```
 ## Docker
 ```
 docker pull ninomoriaty/m6apipe
