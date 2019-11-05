@@ -1,5 +1,5 @@
 - [Home](https://github.com/kingzhuky/m6APipe/wiki)
-    + [Instructions]()
+    + [Instructions](https://github.com/kingzhuky/m6APipe/wiki/Instructions)
     + [Installation](https://github.com/kingzhuky/m6APipe/wiki/Installation)
     + [Quick Start](https://github.com/kingzhuky/m6APipe/wiki/Quick-Start)
     + [Parameters](https://github.com/kingzhuky/m6APipe/wiki/Parameters-of-Config-File)
