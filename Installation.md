@@ -35,7 +35,7 @@ git clone https://github.com/compgenomics/MeTPeak.git && \
 Download [MSPC](https://github.com/Genometric/MSPC) and [.NET Core Runtime](https://dotnet.microsoft.com/download/dotnet-core/2.1)
 ```
 wget https://github.com/Genometric/MSPC/releases/download/v3.3.1/mspc_v3.3.1.zip && \
-    unzip mspc_v3.3.1.zip
+    unzip mspc_v3.3.1.zip -d mspc_dir
 ```
 ## Docker
 ```
