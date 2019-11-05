@@ -1,4 +1,3 @@
-# Installation
 ## Conda
 ```
 git clone https://github.com/kingzhuky/m6APipe.git && \
@@ -36,6 +35,11 @@ Download [MSPC](https://github.com/Genometric/MSPC) and [.NET Core Runtime](http
 ```
 wget https://github.com/Genometric/MSPC/releases/download/v3.3.1/mspc_v3.3.1.zip && \
     unzip mspc_v3.3.1.zip -d mspc_dir
+# .NET Core Runtime(x64)
+wget https://download.visualstudio.microsoft.com/download/pr/7085b86a-0888-49b5-a272-6cd317abc4d3/1d5d8107d575e7fc8b14e9ace9f7667b/dotnet-runtime-2.1.13-linux-x64.tar.gz && \
+    mkdir dotnet-2.1.13 && \
+    tar -zxvf dotnet-runtime-2.1.13-linux-x64.tar.gz -C dotnet-2.1.13 && \
+    export PATH="$(pwd)/dotnet-2.1.13":$PATH
 ```
 ## Docker
 ```
