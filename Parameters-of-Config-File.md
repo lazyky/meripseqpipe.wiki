@@ -1,4 +1,3 @@
-# Parameters of Config File
 The typical command for running the pipeline is as follows:
 ```
 nextflow path/to/m6APipe/main.nf -c nextflow.config --readPaths path/to/datapath --designfile path/to/designfile --comparefile path/to/comparefile -profile standard[,docker] -resume
