@@ -3,7 +3,7 @@ The typical command for running the pipeline is as follows:
 nextflow path/to/m6APipe/main.nf -c nextflow.config --readPaths path/to/datapath --designfile path/to/designfile --comparefile path/to/comparefile -profile standard[,docker] -resume
 ```
 As you can see, you can use the parameter like the above command "--fasta path/to/fasta_file" 
-## Detail of parameters
+## Detail of Parameters
 
 | Mandatory arguments|  |
 | --- | --- |
@@ -49,8 +49,7 @@ As you can see, you can use the parameter like the above command "--fasta path/t
 | skip_edger  | Skip the EdgeR process of differential expression analysis steps |
 | skip_deseq2 | Skip the DESeq2 process of differential expression analysis steps |
 
-## Setting your own config
-### Designfile
+### Designfile Structure
 Edit the nextflow.config and define "readPaths", "aligners", "designfile", "comparefile" and correspondiente alignment index for recommend.
 Designfile is just like the following table with a comma (,) separated, which is .csv suffix file.
 
@@ -95,6 +94,6 @@ A.bam
 B.bam
 ```
 
-### Comparefile
+### Comparefile Structure
 Comparefile is just like the following text which is a "\_vs\_" between two groups. 
 >group_Endo_vs_group_ES
