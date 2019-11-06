@@ -41,7 +41,3 @@ wget https://download.visualstudio.microsoft.com/download/pr/7085b86a-0888-49b5-
     tar -zxvf dotnet-runtime-2.1.13-linux-x64.tar.gz -C dotnet-2.1.13 && \
     export PATH="$(pwd)/dotnet-2.1.13":$PATH
 ```
-## Docker
-```
-docker pull ninomoriaty/m6apipe
-```
