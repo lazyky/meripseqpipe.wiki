@@ -1,6 +1,6 @@
 ## Installation
 ### Install Nextflow
-Install Nextflow by using the following command:
+Install [Nextflow](https://www.nextflow.io/) by using the following command:
 ```
 curl -s https://get.nextflow.io | bash 
 ```
@@ -23,31 +23,29 @@ conda activate nf-core-m6APipe-1.0dev
 ```
 Waiting for the conda environment of m6APipe to be built.
 ##### Install MATK
-MATK  is one of the PeakCalling tools which arranged by m6APipe. ( options )
+[MATK](http://matk.renlab.org)  is one of the PeakCalling tools which arranged by m6APipe. ( options )
 ```
 wget http://matk.renlab.org/download/MATK-1.0.jar
 ```
 ##### Install MeTPeak
-MeTPeak is one of the PeakCalling tools which arranged by m6APipe. ( options )
+[MeTPeak](https://github.com/compgenomics/MeTPeak) is one of the PeakCalling tools which arranged by m6APipe. ( options )
 ```
 git clone https://github.com/compgenomics/MeTPeak.git && \
-    R CMD build MeTPeak/ && \
-    R CMD INSTALL MeTPeak_1.0.0.tar.gz && \
+    R CMD INSTALL MeTPeak/ && \
     rm -rf MeTPeak*
 ```
 ##### Install QNB
-QNB is one of the methylation analysis methods which arranged by m6APipe. ( options )
+[QNB](https://cran.r-project.org/src/contrib/Archive/QNB/) is one of the methylation analysis methods which arranged by m6APipe. ( options )
 ```
 wget https://cran.r-project.org/src/contrib/Archive/QNB/QNB_1.1.11.tar.gz && \
     R CMD INSTALL QNB_1.1.11.tar.gz && \
     rm QNB_1.1.11.tar.gz
 ```
 ##### Install MeTDiff
-MeTDiff is one of the methylation analysis methods which arranged by m6APipe. ( options )
+[MeTDiff](https://github.com/compgenomics/MeTDiff) is one of the methylation analysis methods which arranged by m6APipe. ( options )
 ```
 git clone https://github.com/compgenomics/MeTDiff.git && \
-    R CMD build MeTDiff/ && \
-    R CMD INSTALL MeTDiff_1.0.tar.gz && \
+    R CMD INSTALL MeTDiff/ && \
     rm -rf MeTDiff*
 ```
 
