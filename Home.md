@@ -53,7 +53,7 @@ The m6APipe pipeline needs as the input following files:
 
 ##### Designfile
 Edit the nextflow.config and define "readPaths", "designfile", "comparefile", "aligners" and correspondiente alignment index for recommend.
-Designfile is just like the following table with a comma (,) separated, which is .csv suffix file. You also can see in [designfile_test.csv](https://github.com/kingzhuky/m6APipe/blob/master/test_data/designfile_test.csv).
+Designfile is just like the following table with a comma (,) separated, which is .csv suffix file. You also can see in [designfile_test.csv]( https://github.com/kingzhuky/m6APipe/blob/master/test_data/designfile_test.csv).
 
 
 | Sample_ID| input_FileName | ip_FileName |  Group |
@@ -74,8 +74,8 @@ https://github.com/kingzhuky/m6APipe/blob/master/test_data/comparefile.txt). 
 >group_Endo_vs_group_ES
 #### Pipeline Steps
 m6APipe allows you to run pipelines skip the tools by your params.
-You can skip the tools by using `--skip_ToolsName` or not(default), just list `--skip_metpeak`
-
+You can skip the tools by using `--skip_ToolsName` or not(default), just like `--skip_metpeak`.
+And you can change the mode parameter by using `--Parameter  Selection`, just like `--peakMerged_mode mspc`
 
 | Step  | Pipeline |  Mode Parameter | Selection|
 | :-: | :-: | :-: | :-: |
@@ -112,3 +112,4 @@ You can skip the tools by using `--skip_ToolsName` or not(default), ju
     * [edgeR](http://bioconductor.org/packages/edgeR/)
     * [cufflinks](http://cole-trapnell-lab.github.io/cufflinks/)
     * Several R packages for downstream analysis.
+
