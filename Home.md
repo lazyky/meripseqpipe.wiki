@@ -33,7 +33,7 @@ Running m6APipe by conda:
 nextflow run path/to/m6APipe/main.nf -c nextflow.config
 ```
 
-##### Launch Report builded by R-Shiny
+##### Launch Report builded by R-Shiny
 ```
 docker pull kingzhuky/m6areport
 m6APipe_result="/path/to/results.m6APipe"              
