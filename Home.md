@@ -53,7 +53,7 @@ The m6APipe pipeline needs as the input following files:
 
 ##### Designfile
 Edit the nextflow.config and define "readPaths", "designfile", "comparefile", "aligners" and correspondiente alignment index for recommend.
-Designfile is just like the following table with a comma (,) separated, which is .csv suffix file. You also can see in [designfile_test.csv]( https://github.com/kingzhuky/m6APipe/blob/master/test_data/designfile_test.csv).
+Designfile is just like the following table with a comma (,) separated, which is .csv suffix file. You also can see in [designfile_test.csv](https://github.com/kingzhuky/m6APipe/blob/master/test_data/designfile_test.csv).
 
 
 | Sample_ID| input_FileName | ip_FileName |  Group |
