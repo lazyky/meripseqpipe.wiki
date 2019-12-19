@@ -56,5 +56,5 @@ Download [MSPC](https://github.com/Genometric/MSPC) and Add it into enviro
 ```
 wget -O mspc.zip "https://github.com/Genometric/MSPC/releases/latest/download/mspc.zip" && \
     unzip mspc.zip -d mspc
-echo "export PATH=`pwd`/mspc:\$PATH" > ~/.bashrc
+echo "export PATH=`pwd`/mspc:\$PATH" >> ~/.bashrc
 ```
